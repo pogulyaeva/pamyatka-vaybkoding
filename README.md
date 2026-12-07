@@ -15,3 +15,10 @@
 - Публичная версия: https://pogulyaeva.github.io/pamyatka-vaybkoding/ot-idei-k-tz-planu.html
 - Исходная страница: `site/ot-idei-k-tz-planu.html`
 - Прогресс хранится отдельно от первой памятки в `localStorage` браузера.
+
+## Разработка продукта по шагам
+
+Третья памятка: работа по плану, проверки, сохранение версий, исправления и сверка MVP с ТЗ. Девять этапов и отдельный прогресс.
+
+- Публичная версия: https://pogulyaeva.github.io/pamyatka-vaybkoding/razrabotka-po-shagam.html
+- Исходная страница: `site/razrabotka-po-shagam.html`
